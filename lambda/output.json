@@ -1,0 +1,1 @@
+{"ec2": [{"InstanceId": "i-0d31b24006932e486", "action": "terminate (low usage)"}, {"InstanceId": "i-07a80edadd68830ce", "action": "skipped (recently launched)"}, {"InstanceId": "i-04a41e3681582f1a2", "action": "skipped (recently launched)"}], "rds": [{"DBInstanceId": "terraform-20250930054539449500000001", "action": "skipped (recently launched)"}]}
